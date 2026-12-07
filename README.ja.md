@@ -100,7 +100,6 @@ npx skills add https://github.com/nevertoday/xxd-panel-060 --skill xxd-panel-060
   </tr>
   <tr>
     <td width="50%"><a href="https://x.com/xiaoxiaodong01/status/2092190049999937946"><img src="./assets/examples/sample-03.jpg" alt="XXD Panel 060"></a></td>
-    <td width="50%"><a href="https://x.com/xiaoxiaodong01/status/2092190049999937946"><img src="./assets/examples/sample-04.jpg" alt="XXD Panel 060"></a></td>
   </tr>
 </table>
 

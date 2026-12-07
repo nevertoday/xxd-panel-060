@@ -9,9 +9,8 @@
   - `sample-01.jpg`
   - `sample-02.jpg`
   - `sample-03.jpg`
-  - `sample-04.jpg`
 
-The original post's fourth media slot is byte-identical to the third. Both files are retained to mirror the source attachment slots, not to claim two distinct designs.
+The original post's fourth media slot is byte-identical to the third, so only one copy is kept.
 
 ## Additional landscape samples
 
