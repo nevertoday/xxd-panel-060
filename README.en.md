@@ -11,7 +11,7 @@
 <table>
   <tr>
     <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 060"></td>
-    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 060"></td>
+    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 060"></td>
   </tr>
 </table>
 
@@ -72,10 +72,6 @@ Each image below is a finished result this Skill made from one photo. The top–
 <table>
   <tr>
     <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 060"></td>
-    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 060"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 060"></td>
     <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 060"></td>
   </tr>
 </table>

@@ -27,10 +27,8 @@ The project READMEs keep original X samples and additional landscape samples in 
 
 ## Additional portrait samples
 
-- Source reuse: the same four verified inputs listed above, in the same order.
+- Removed: two former portrait samples showed a third party's identity card and were deleted, including from history.
 - `sample-09.png` ← `group_010/037.jpg`
-- `sample-10.png` ← `group_010/038.jpg`
-- `sample-11.png` ← `group_010/039.png`
 - `sample-12.png` ← `group_010/040.jpg`
 - Style identity: XXD Panel 060; reviewed against its original prompt and original X samples.
 - Delivery: 1536×2048 PNG, 3:4 top-bottom composition, English copy governed by the Panel brief.
